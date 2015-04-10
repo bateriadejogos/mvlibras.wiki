@@ -7,7 +7,7 @@ Para utilizar nosso sistema você terá de instalar as seguintes tecnologias, pa
 * [Python 2.7.8](https://www.python.org/downloads/release/python-278/)
 * [Django 1.6.5](https://www.djangoproject.com/download/) -> Instale com o [Pip](https://bootstrap.pypa.io/get-pip.py), depois use o comando `pip install Django==1.6.5`.
 * [NLTK 3.0.1](http://www.nltk.org/install.html) -> Deverá instalar também o Numpy, a versão tem de ser relativa ao Python, em nosso caso a 2.7.8, logo você terá de instalar o [numpy-1.8.1-win32-superpack-python2.7](http://sourceforge.net/projects/numpy/files/NumPy/1.8.1/numpy-1.8.1-win32-superpack-python2.7.exe/download) no Windows, no MAC/Unix use o comando `pip install -U numpy==1.8.1` para manter a versão para este aplicativo.
-* [MySQL 5.6](https://dev.mysql.com/downloads/installer/)
+* [MySQL 5.5.28](https://dev.mysql.com/downloads/installer/) -> use o comando `pip install mysql==5.5.28`
 
 As tecnologias acima são suficientes para rodar a aplicação. Vale ressaltar que além do Python, utilizamos também o HTML5, Javascript e JQuery 2.03 como linguagens de implementação. Bem como as seguintes frameworks e bibliotecas:
 * [Semantic-UI](http://semantic-ui.com/) -> utilizada para criar layout responsivos e amigáveis aos usuários.
