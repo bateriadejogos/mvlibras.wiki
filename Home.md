@@ -13,3 +13,5 @@ Em caso de erros com o Numpy, execute o seguinte comando `sudo apt-get install p
 As tecnologias acima são suficientes para rodar a aplicação. Vale ressaltar que além do Python, utilizamos também o HTML5, Javascript e JQuery 2.03 como linguagens de implementação. Bem como as seguintes frameworks e bibliotecas:
 * [Semantic-UI](http://semantic-ui.com/) -> utilizada para criar layout responsivos e amigáveis aos usuários.
 * [Dicionário INES](http://www.acessibilidadebrasil.org.br/libras/) -> Vídeos em LIBRAS. A biblioteca tem de ser adquirida pelos usuários, não podemos compartilha-la. Mas a aplicação será disposta com algumas palavras, cerca de 1300. O restante deve ser adquirido pelos administradores e alimentada pelos usuários. Vale lembrar que existem diversos dicionários que podem substituir este, dese de que seja em vídeo mp4, com codec H.264 que é recomendável para web (você pode converter os videos a este formato).
+
+Configurações bem sucedidas em instalação Ubuntu Desktop versão 14.04 LST.
